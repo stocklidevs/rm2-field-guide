@@ -1,0 +1,10 @@
+{
+  "name": "Hello E-Ink",
+  "application": "/home/root/xovi/exthome/appload/hello-eink/hello-eink",
+  "workingDirectory": "/home/root/xovi/exthome/appload/hello-eink/",
+  "environment": {},
+  "args": [],
+  "qtfb": true,
+  "aspectRatio": "original",
+  "disablesWindowedMode": true
+}
